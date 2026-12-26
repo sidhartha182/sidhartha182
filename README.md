@@ -1,4 +1,4 @@
-![Sidhartha Das · Product manager and developer in Bengaluru, India. Mochi sits by a laptop as Orbit rises over the city.](art/hero.png)
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="art/hero.png"><img src="art/hero.webp" width="100%" alt="Sidhartha Das · Product manager and developer in Bengaluru, India. Mochi sits beside a laptop under a shooting star."></picture>
 
 <p align="center">
   <a href="https://sidhartha182.github.io/sidhartha_das_3/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
@@ -11,8 +11,8 @@ I work on lending products. After hours, I build things I wish my own devices co
 Two questions took over my desk. Could I use my Android tablet to sketch feedback on a Mac window? And could I get a tiny cat to sit on top of that same window?
 
 <p align="center">
-  <a href="https://sidhartha182.github.io/mochi-desktop/"><img src="art/mochi.png" width="49%" alt="Mochi — Meet 12 desktop pets for Mac and Android" /></a>
-  <a href="https://sidhartha182.github.io/orbit/"><img src="art/orbit.png" width="49%" alt="Orbit — Connect a Mac and Android tablet over local Wi-Fi" /></a>
+  <a href="https://sidhartha182.github.io/mochi-desktop/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/mochi.png"><img src="art/mochi.webp" width="49%" alt="Mochi — Meet 12 desktop pets for Mac and Android"></picture></a>
+  <a href="https://sidhartha182.github.io/orbit/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/orbit.png"><img src="art/orbit.webp" width="49%" alt="Orbit — Connect a Mac and Android tablet over local Wi-Fi"></picture></a>
 </p>
 
 **[Mochi](https://github.com/sidhartha182/mochi-desktop)** climbs windows, chases your cursor and naps while you work. On Android, try leading a pet around with a stylus.
