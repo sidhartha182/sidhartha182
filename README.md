@@ -8,24 +8,29 @@
 
 I work on lending products. After hours, I build things I wish my own devices could do.
 
-Two questions took over my desk. Could I use my Android tablet to sketch feedback on a Mac window? And could I get a tiny cat to sit on top of that same window?
+Could I sketch feedback on a Mac window from my Android tablet? Could I get a tiny cat to sit on that same window? And how could I switch AI assistants without explaining the whole project again?
 
 <p align="center">
   <a href="https://sidhartha182.github.io/mochi-desktop/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/mochi.png"><img src="art/mochi.webp" width="49%" alt="Mochi — Meet 12 desktop pets for Mac and Android"></picture></a>
   <a href="https://sidhartha182.github.io/orbit/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/orbit.png"><img src="art/orbit.webp" width="49%" alt="Orbit — Connect a Mac and Android tablet over local Wi-Fi"></picture></a>
+  <br>
+  <a href="https://sidhartha182.github.io/continuum/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/continuum.png"><img src="art/continuum.webp" width="99%" alt="Continuum — Switch your AI. Keep your context. Explore Continuum for Mac."></picture></a>
 </p>
 
 **[Mochi](https://github.com/sidhartha182/mochi-desktop)** climbs windows, chases your cursor and naps while you work. On Android, try leading a pet around with a stylus.
 
 **[Orbit](https://github.com/sidhartha182/orbit)** turns an Android tablet into a Mac trackpad, shortcut deck and drawing pad. Freeze a window preview, mark it up and send it back over Wi-Fi. *Development preview.*
 
-<details>
-<summary><strong>What do a desktop cat and a wireless trackpad have in common?</strong></summary>
+**[Continuum](https://github.com/sidhartha182/continuum)** keeps project decisions and unfinished tasks on your Mac. Pick up a Codex project in Claude with a brief you can review before sharing. [Explore the website ↗](https://sidhartha182.github.io/continuum/) · [Watch the walkthrough](https://sidhartha182.github.io/continuum/#films)
 
-I want both to be quiet when I’m away from the keyboard.
+<details>
+<summary><strong>What do these three apps have in common?</strong></summary>
+
+I want all three to be quiet when I’m away from the keyboard.
 
 - In **Mochi**, Ultra Eco checks less often during long rests and keeps the same movement timing when your pet wakes up.
 - In **Orbit**, Ultra Eco opens a short pairing window on demand. When you do share a screen, Orbit uses the lower of the two frame rate limits.
+- In **Continuum**, Git snapshots and Codex session searches run only when you ask. There’s no background scan.
 
 My favorite performance question is simple. What can the app stop doing?
 
